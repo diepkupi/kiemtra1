@@ -4,7 +4,7 @@ body{background-color: #dfddd8;}
 
 .menu {
   z-index: 99;
-  background-color: #3a74a7;
+  background-color: hsl(208, 48%, 44%);
   padding: 10px 0;
 }
 
